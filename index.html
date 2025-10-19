@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Team Parali — Turning Crop Waste into Green Energy</title>
+  <meta name="description" content="Team Parali: decentralized solar biorefineries turning rice straw & bagasse into bio-products and green hydrogen. Pilot-ready, social-first, carbon-negative." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fbfdf9;
+      --card:#ffffff;
+      --accent-600:#117a3d;
+      --accent-500:#219653;
+      --muted:#6b7280;
+      --glass: rgba(255,255,255,0.7);
+      --max-width:1100px;
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,var(--bg),#f3faf0);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px;}
+    /* Header */
+    header{
+      position:sticky;top:10px;z-index:40;
+      background:transparent;
+      padding:10px 0;
+    }
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;
+      background:transparent;
+    }
+    .brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit}
+    .logo{
+      width:46px;height:46px;border-radius:10px;display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--accent-600),var(--accent-500));
+      color:#fff;font-weight:700;font-size:18px;
+      box-shadow:0 6px 18px rgba(33,150,83,0.15);
+    }
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a:hover{color:var(--accent-600)}
+    /* Hero */
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0;
+    }
+    .hero-card{
+      background:linear-gradient(180deg,var(--card),#f7fff8);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow:0 10px 30px rgba(15,23,42,0.06);
+      backdrop-filter: blur(6px);
+    }
+    h1{font-size:28px;margin:0 0 8px 0}
+    p.lead{margin:0 0 18px 0;color:var(--muted);font-size:15px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:10px;
+      text-decoration:none;font-weight:700;border:0;cursor:pointer;
+    }
+    .btn-primary{background:linear-gradient(90deg,var(--accent-600),var(--accent-500));color:white;box-shadow:0 8px 18px rgba(33,150,83,0.18)}
+    .btn-outline{background:transparent;border:1px solid rgba(15,23,42,0.06);color:var(--accent-600)}
+    /* hero right illustration */
+    .card-illustration{
+      background:linear-gradient(180deg,#ffffff,#f6fff6);
+      border-radius:12px;padding:18px;height:100%;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;
+      box-shadow:0 8px 30px rgba(17,122,61,0.06);
+    }
+    .stat-grid{display:flex;gap:12px;flex-wrap:wrap;width:100%}
+    .stat{flex:1;min-width:120px;background:var(--glass);padding:10px;border-radius:10px;text-align:center}
+    .stat strong{display:block;font-size:18px;color:var(--accent-600)}
+    .stat small{color:var(--muted)}
+    /* Sections */
+    section{padding:36px 0}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 8px 30px rgba(15,23,42,0.04)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+    ul.clean{margin:0;padding-left:18px;color:var(--muted)}
+    .impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .impact-item{background:linear-gradient(180deg,#fff,#f8fff9);padding:18px;border-radius:10px;box-shadow:0 8px 20px rgba(17,122,61,0.04)}
+    .impact-item h3{margin:0 0 6px 0;color:var(--accent-600)}
+    /* Contact */
+    form{display:grid;gap:12px}
+    input,textarea{
+      width:100%;padding:12px;border-radius:10px;border:1px solid #e6eef0;background:white;font-size:14px;
+    }
+    textarea{min-height:120px;resize:vertical}
+    footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;gap:18px}
+      .impact-grid{grid-template-columns:repeat(2,1fr)}
+      nav a{display:none}
+    }
+    @media (max-width:560px){
+      .impact-grid{grid-template-columns:1fr}
+      .two-col{grid-template-columns:1fr}
+      h1{font-size:22px}
+      .logo{width:40px;height:40px;font-size:16px}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#f2fff5;color:var(--accent-600);font-weight:600}
+  </style>
+</head>
+<body>
+  <header class="container" aria-hidden="false">
+    <div class="nav" role="navigation" aria-label="Main navigation">
+      <a class="brand" href="#home">
+        <div class="logo" aria-hidden="true">P</div>
+        <div>
+          <div style="font-weight:700">Team Parali</div>
+          <div style="font-size:12px;color:var(--muted)">Turning Crop Waste into Green Energy</div>
+        </div>
+      </a>
+      <nav aria-label="Quick links">
+        <a href="#about">About</a>
+        <a href="#impact">Impact</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="home" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-card">
+        <span class="pill">IDEOLOGY · Pilot Ready</span>
+        <h1 id="hero-title">Turning Crop Waste into Green Energy</h1>
+        <p class="lead">Team Parali builds modular, solar-powered micro-bioreactors that convert rice straw and sugarcane bagasse into bio-paper, bio-utensils, biochar and nascent green hydrogen — reducing pollution and creating rural livelihoods.</p>
+
+        <div class="cta-row" style="margin-top:10px">
+          <a class="btn btn-primary" href="#contact">Request Pilot Funding</a>
+          <a class="btn btn-outline" href="#impact">Impact Metrics</a>
+        </div>
+
+        <div style="margin-top:18px" class="muted">
+          <strong>Quick facts</strong>
+          <div class="stat-grid" style="margin-top:10px">
+            <div class="stat"><strong>Modular</strong><small>Village-level units</small></div>
+            <div class="stat"><strong>Multi-product</strong><small>Paper·Utensils·Biochar</small></div>
+            <div class="stat"><strong>Social</strong><small>Farmer & women-led</small></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card-illustration" aria-hidden="false">
+        <!-- Simple illustrative SVG (no external images) -->
+        <svg width="220" height="180" viewBox="0 0 300 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration: solar biorefinery">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#a8e6a1"/><stop offset="1" stop-color="#58c77a"/></linearGradient>
+          </defs>
+          <rect x="14" y="80" width="260" height="110" rx="12" fill="#fff"/>
+          <g transform="translate(20,10)">
+            <rect x="0" y="10" width="120" height="18" rx="6" fill="url(#g1)"/>
+            <text x="6" y="22" font-size="10" fill="#06482f" font-weight="700">Solar Reactor</text>
+            <rect x="140" y="10" width="90" height="18" rx="6" fill="#ffeccf"/>
+            <text x="148" y="22" font-size="10" fill="#6b4a00" font-weight="700">Bio-Products</text>
+
+            <path d="M16 48 q40 30 90 12" stroke="#8fd2a7" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <circle cx="40" cy="66" r="8" fill="#f6b26b"/>
+            <rect x="120" y="56" width="28" height="20" rx="4" fill="#e8e8e8"/>
+            <text x="122" y="71" font-size="9" fill="#333">Paper</text>
+
+            <g transform="translate(6,90)">
+              <rect x="0" y="0" width="220" height="12" rx="6" fill="#f0fff3"/>
+              <text x="8" y="9" font-size="10" fill="#007a3d">Decentralized • Low-CAPEX • Farmer-first</text>
+            </g>
+          </g>
+        </svg>
+
+        <div style="font-size:13px;color:var(--muted);text-align:center;margin-top:6px">Pilot-ready prototype • AI-enabled monitoring</div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-title">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px">
+        <h2 id="about-title">About Team Parali</h2>
+        <div class="muted">Sustainable biorefinery • Rural-first</div>
+      </div>
+
+      <div class="card two-col" aria-hidden="false">
+        <div>
+          <h3 style="margin-top:0">What we do</h3>
+          <p class="muted">We develop compact solar photocatalytic reactors that convert agricultural residues into higher-value bio-materials. Our model is designed for village-level deployment, creating local jobs and preventing stubble burning.</p>
+          <ul class="clean">
+            <li>Collect & aggregate farm residues with fair compensation to farmers</li>
+            <li>Solar-driven photocatalytic conversion using perovskite catalyst</li>
+            <li>Produce bio-paper, compostable utensils, biochar; roadmap to green hydrogen</li>
+            <li>AI + IoT for yield optimization and impact monitoring</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="margin-top:0">Why it matters</h3>
+          <p class="muted">Avoiding residue burning reduces PM2.5 and CO₂ emissions, and creates monetizable products from waste. Our decentralized approach minimizes logistics, lowers CAPEX, and centers women & farmer co-ops in operations.</p>
+
+          <div style="margin-top:12px">
+            <strong>Key assets</strong>
+            <ul class="clean">
+              <li>Prototype reactor & catalyst formulation (lab-validated)</li>
+              <li>Community engagement blueprint & procurement model</li>
+              <li>AI dashboard for real-time production & sustainability KPIs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT -->
+    <section id="impact" aria-labelledby="impact-title">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px">
+        <h2 id="impact-title">Impact & Metrics</h2>
+        <div class="muted">Measurable · Local · Scalable</div>
+      </div>
+
+      <div class="impact-grid" role="list">
+        <div class="impact-item" role="listitem">
+          <h3>Carbon Reduction</h3>
+          <p class="muted">Each unit aims to avoid ~100 tCO₂e/year by preventing burning and sequestering carbon in biochar. We will verify via emissions factor methodology and satellite imagery.</p>
+        </div>
+
+        <div class="impact-item" role="listitem">
+          <h3>Economic Uplift</h3>
+          <p class="muted">Farmers earn by selling residues; projected income uplift of 15–20% per participating household. Each micro-unit creates 10–15 local jobs with 40% women participation.</p>
+        </div>
+
+        <div class="impact-item" role="listitem">
+          <h3>Material Substitution</h3>
+          <p class="muted">Produce compostable bio-paper & utensils that reduce single-use plastic demand for local markets and CSR buyers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px">
+        <h2 id="contact-title">Contact & Pilot Request</h2>
+        <div class="muted">Ready to deploy pilot • Seeking seed support</div>
+      </div>
+
+      <div class="card">
+        <div style="display:grid;grid-template-columns:1fr 340px;gap:20px">
+          <div>
+            <p style="margin-top:0" class="muted">If you are an investor, grant body, or partner interested in piloting or learning more, send us a message. Preferred ask for initial pilot: <strong>$5,000</strong> (reactor setup, catalyst, IoT, training).</p>
+
+            <form id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+              <input id="name" name="name" type="text" placeholder="Your name* (organization or person)" required />
+              <input id="email" name="email" type="email" placeholder="Email* (we will respond)" required />
+              <input id="subject" name="subject" type="text" placeholder="Subject (e.g., Pilot interest)" />
+              <textarea id="message" name="message" placeholder="Message (brief) — e.g., interest level, timeline, contact info" required></textarea>
+              <div style="display:flex;gap:10px">
+                <!-- We use mailto as backend-less fallback -->
+                <button class="btn btn-primary" type="submit">Send Message</button>
+                <a class="btn btn-outline" href="mailto:team.parali@example.com?subject=Pilot%20Interest&body=Hello%20Team%20Parali," target="_blank" rel="noopener">Email Directly</a>
+              </div>
+              <div id="formStatus" class="muted" style="margin-top:8px"></div>
+            </form>
+          </div>
+
+          <aside style="background:#f7fff8;border-radius:10px;padding:14px">
+            <h4 style="margin:0 0 8px 0;color:var(--accent-600)">Team & Quick Info</h4>
+            <p style="margin:0;color:var(--muted)"><strong>Lead:</strong> Team Parali (founder team – technical + community engagement)</p>
+            <p style="margin:6px 0 0 0;color:var(--muted)"><strong>Pilot Ask:</strong> $5,000</p>
+            <p style="margin:6px 0 0 0;color:var(--muted)"><strong>Location (pilot):</strong> Rural site in Punjab / UP (example)</p>
+            <p style="margin-top:12px"><strong>Repo / Pitch:</strong> <span style="color:var(--muted)">link to GitHub / Pitch deck</span></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <footer aria-label="Footer">
+      <div class="muted">© <strong>Team Parali</strong> · Turning Crop Waste into Green Energy · <a href="#contact" style="color:var(--accent-600);text-decoration:none">Contact</a></div>
+    </footer>
+  </main>
+
+  <script>
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(href.length>1){
+          e.prevent
